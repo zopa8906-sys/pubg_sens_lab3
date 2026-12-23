@@ -2,12 +2,12 @@
   "name": "pubg-sens-lab",
   "version": "2.0.0",
   "private": true,
-  "description": "PUBG Mobile Sens Lab offline Android app",
   "dependencies": {
-    "@capacitor/core": "^6.1.2",
-    "@capacitor/android": "^6.1.2"
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/android": "^6.0.0",
+    "@capacitor-community/text-recognition": "^6.0.0"
   },
   "devDependencies": {
-    "@capacitor/cli": "^6.1.2"
+    "@capacitor/cli": "^6.0.0"
   }
 }
