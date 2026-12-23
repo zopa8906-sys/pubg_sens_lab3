@@ -1,0 +1,6 @@
+{
+  "appId": "com.pubgsens.lab",
+  "appName": "PUBG Sens Lab",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
