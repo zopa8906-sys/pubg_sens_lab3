@@ -1,13 +1,14 @@
 {
  "name": "pubg-sens-lab",
- "version": "1.0.0",
+ "version": "2.1.0",
  "private": true,
+ "description": "PUBG Mobile Sens Lab offline Android app with ML Kit OCR",
  "dependencies": {
- "@capacitor/core": "^6.0.0",
- "@capacitor/android": "^6.0.0",
- "@capacitor-community/text-recognition": "^6.0.0"
+ "@capacitor/core": "^6.1.2",
+ "@capacitor/android": "^6.1.2",
+ "@pantrist/capacitor-plugin-ml-kit-text-recognition": "^6.2.1"
  },
  "devDependencies": {
- "@capacitor/cli": "^6.0.0"
+ "@capacitor/cli": "^6.1.2"
  }
 }
