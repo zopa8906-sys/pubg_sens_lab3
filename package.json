@@ -1,13 +1,13 @@
 {
-  "name": "pubg-sens-lab",
-  "version": "2.0.0",
-  "private": true,
-  "dependencies": {
-    "@capacitor/core": "^6.0.0",
-    "@capacitor/android": "^6.0.0",
-    "@capacitor-community/text-recognition": "^6.0.0"
-  },
-  "devDependencies": {
-    "@capacitor/cli": "^6.0.0"
-  }
+ "name": "pubg-sens-lab",
+ "version": "1.0.0",
+ "private": true,
+ "dependencies": {
+ "@capacitor/core": "^6.0.0",
+ "@capacitor/android": "^6.0.0",
+ "@capacitor-community/text-recognition": "^6.0.0"
+ },
+ "devDependencies": {
+ "@capacitor/cli": "^6.0.0"
+ }
 }
